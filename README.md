@@ -321,6 +321,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0062-unique-paths) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0166-fraction-to-recurring-decimal) |
 | [0189-rotate-array](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0189-rotate-array) |
 | [0223-rectangle-area](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0223-rectangle-area) |
@@ -428,6 +429,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0032-longest-valid-parentheses) |
+| [0062-unique-paths](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0097-interleaving-string) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -936,6 +938,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
