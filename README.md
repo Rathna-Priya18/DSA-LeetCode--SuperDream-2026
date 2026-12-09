@@ -99,6 +99,7 @@
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2256-minimum-average-difference](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2425-bitwise-xor-of-all-pairings) |
@@ -188,6 +189,7 @@
 | [1797-design-authentication-manager](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1797-design-authentication-manager) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1948-delete-duplicate-folders-in-system) |
+| [2301-match-substring-after-replacement](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2301-match-substring-after-replacement) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2547-minimum-cost-to-split-an-array) |
@@ -607,6 +609,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2301-match-substring-after-replacement](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -1149,6 +1152,7 @@
 | [0214-shortest-palindrome](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0572-subtree-of-another-tree) |
+| [2301-match-substring-after-replacement](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2301-match-substring-after-replacement) |
 ## Manacher
 |  |
 | ------- |
