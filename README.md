@@ -99,6 +99,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2256-minimum-average-difference](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -1000,6 +1001,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2104-sum-of-subarray-ranges](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Brainteaser
 |  |
@@ -1340,6 +1342,7 @@
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0456-132-pattern) |
+| [2104-sum-of-subarray-ranges](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Suffix Array
 |  |
