@@ -348,6 +348,7 @@
 | [0268-missing-number](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0357-count-numbers-with-unique-digits) |
 | [0365-water-and-jug-problem](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0365-water-and-jug-problem) |
@@ -1007,6 +1008,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1025-divisor-game) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1227-airplane-seat-assignment-probability) |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
