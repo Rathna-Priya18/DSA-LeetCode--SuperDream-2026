@@ -132,6 +132,7 @@
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -482,6 +483,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -733,6 +735,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -1254,6 +1257,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/2076-process-restricted-friend-requests) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Minimum Spanning Tree
 |  |
@@ -1316,6 +1320,7 @@
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -1358,4 +1363,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/1201-ugly-number-iii) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rathna-Priya18/DSA-LeetCode-2026/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
